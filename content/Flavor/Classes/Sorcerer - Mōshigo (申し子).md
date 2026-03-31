@@ -1,0 +1,4 @@
+Mōshigo (申し子) - "Child of Promise" / "Answered Prayer".
+In Japanese folklore, when a couple cannot have a child or desires great fortune, they pray to a Kami or a Buddha, and the resulting child is a Mōshigo. These children are almost always born with innate, supernatural gifts (like Momotarō or Kintarō). 
+# Patronage (Patron deity)
+The concept of an ancestor doing a great deed for a [[Kannagara no Michi (随神の道) — The Way of the Kami]] patron, and as a reward, their bloodline was magically blessed, isn't constraining, as the origin of the magical blessing can very easily be tied to a [[Tenchō (天朝) - Heavenly Court]] [[Kenmon (権門) - Houses of Authority & Power|Lord]]. 

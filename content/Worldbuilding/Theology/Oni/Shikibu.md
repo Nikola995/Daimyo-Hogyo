@@ -1,0 +1,7 @@
+Shikibu the Corrupter is the Oni Lord of Corruption and Deceit, also known as the Great Corpse Walker and the Undying Parasite. He is the smallest of the [[Oni Lords]], standing only a little taller than a human. He appears as a winged humanoid creature, with the body of a giant, bipedal, gray-kinned bat, and the face of a twisted goat-man. He has two long horns protruding from his head, and a thin tail. A dark brown mane covers the top of his head, and runs along his back. Apart from [[Saisho]], he is the oldest of the [[Oni Lords]].
+
+Shikibu has the ability to possess the bodies of the deceased when his mortal body is destroyed. The strain of being a vessel for Shikibu’s spirit, leaves a body as a burned out husk after a few days.
+
+He very much enjoys utilizing his superior mental faculties to manipulate those around him, and making them play right into his hand. However, when push comes to shove, Shikibu is a powerful spellcaster, and the more bodies he leaves in his wake, the harder he is to destroy.
+
+His cultists most commonly aspire to become maho-tsukai necromancers. They try to influence both politics and public opinion from the shadows through subtle manipulation. They carve the skin of their foreheads to engrave the Mark of Shikibu into their skulls, only to reattach the skin and have the wound healed. They identify each other by touching each others foreheads, revealing the engraving underneath with a careful touch.

@@ -1,0 +1,4 @@
+Rōnin are [[Bukan (武官) — Martial Officials (Retainers)|retainers]] that have no lord or master and in some cases, had also severed all links with their family or clan.
+A [[Bukan (武官) — Martial Officials (Retainers)|retainer]] becomes a Rōnin, when he or his [[Kenmon (権門) - Houses of Authority & Power|Lord]] have severed their [[Kishōmon (起請文) - Written Oath|Tenchō Chūsei]].
+
+Rōnin do not hold the same status as [[Bukan (武官) — Martial Officials (Retainers)|Bukan]] in the social hierarchy, they are but mercenaries, warriors for hire, and are not considered the same as bandits, only for the potential use they can bring to the state.

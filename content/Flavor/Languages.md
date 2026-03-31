@@ -1,0 +1,3 @@
+The common language is just English with a thick Japanese accent (for high-borns) and broken english (spoken by a Japanese person) (for low-borns)
+Actual Japanese is the in-universe version of celestial, that being the highest orders of [[Tenchō (天朝) - Heavenly Court]]. The [[Tennō (天皇) – Emperor]], his closest court and the [[Konoe (近衛) - "Imperial Guard"]] communicate in this language.
+Other languages, like those of [[Supernatural beings catalog|Supernatural beings]] would be incomprehensible, or otherwise stated.

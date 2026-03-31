@@ -1,0 +1,5 @@
+Most if not all monsters will have more resistances & weaknesses to different types of damage. Usually they will be logically tied to the monster, their environment or the specific encounter, but for some encounters they may be randomly predetermined.
+
+This gives more weight to using Nature checks during combat, to figure out how to fight an opponent to make the combat easier (or sometimes to make the combat fair).
+
+As a balance to this, shops will be stocked with combat items that deal specific types of rare damage, so having a stock of such items will be useful. Ex. Shrines will have holy water available (that deals Radiant damage). Additionally, to not put melee builds at a disadvantage to make use of this mechanic, new items will be crafted and available to allow for a single turn effect on their melee attack to cause a specific type of damage instead of its base type.

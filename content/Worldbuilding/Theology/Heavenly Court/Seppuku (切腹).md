@@ -1,0 +1,6 @@
+Seppuku is a magical binding within a [[Kishōmon (起請文) - Written Oath|Tenchō Chūsei]], which enforces the pledge, and can only be triggered under one of the following conditions:
+- The individual that tried to harm his superior
+- The superior issued a direct command to the individual, which was willfully ignored, and the superior can deem it a betrayal, for which he can trigger Seppuku.
+- The individual has tarnished the [[Tegara (手柄) - Exploits|Honor]] of his superior with his actions to such a point where the only way for his superior can clear his name, he triggers Seppuku.
+Seppuku, once triggered cannot be stopped. It is a ritualistic suicide by disembowelment. In DnD terms, this is equivalent to a Power Word, with the slight difference where Power Word: Kill might have the same effect, it happens instantly, while Seppuku is a performed ritual regardless of the person's consent.
+A less severe punishment to Seppuku is banishment, or the severing of the [[Kishōmon (起請文) - Written Oath]], either by the discretion of the [[Kenmon (権門) - Houses of Authority & Power|superior]].

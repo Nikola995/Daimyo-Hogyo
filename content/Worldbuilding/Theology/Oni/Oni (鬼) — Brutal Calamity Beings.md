@@ -1,0 +1,2 @@
+These beings are the rare case of evil supernatural beings. They actively fight against the divine order, causing chaos and destruction. They are associated with disease, disaster, punishment and karmic retribution.
+While an Oni is a calamity waiting to happen, there are a select few that pose a danger to the entire realm. These are the [[Oni Lords]].

@@ -1,0 +1,3 @@
+Sometimes a group check is required to see if the group overall is successful (otherwise a single failure would mean the group fails). This means everyone in the group rolls against a DC, and the majority result is the outcome.
+Natural 20 and 1 count as double (like 2 players failing).
+In case of a tie (if there is an even number of players), the differences to the DC are summed, and if the sum is not negative ,the group succeeds (ex. DC 10 check, party rolls 8, 9, 10, 13, the differences are -2, -1, 0, 3, summing them up leads to 0, which means the party succeeds).

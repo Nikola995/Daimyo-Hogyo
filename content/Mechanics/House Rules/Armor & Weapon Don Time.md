@@ -1,0 +1,5 @@
+As a supplement to [[Armor & Weapons In Settlements]], the actual changes to make the entire idea mechanically relevant & not debilitating.
+- Sheathing or changing a weapon will be a bonus action
+- Don & Doff armor time is reduced to a full turn (action + bonus action, no movement, no reaction) to get the full effect, or just an action to get half the AC bonus (rounded down to a min. 1).
+
+This will be important, as it may affect combat in an urban setting (causing you to fight without armor or waste time putting it on), having to (maybe) rely more on your surroundings. Sometimes, if you’re wearing cursed armor that cannot be removed, this will also lead to have to find a workaround (difficult persuasion check (if you are notorious and honorable, they might trust you more and the check will be lower) or simply wait on the outskirts, or maybe consider trying to despell the armor and remove it from yourself.

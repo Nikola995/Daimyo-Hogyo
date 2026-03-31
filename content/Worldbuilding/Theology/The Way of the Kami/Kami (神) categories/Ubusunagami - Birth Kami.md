@@ -1,0 +1,8 @@
+# Historical context
+[Ubusunagami](https://en.wikipedia.org/wiki/Ubusunagami) (産土神) - "Birth [[Kannagara no Michi (随神の道) — The Way of the Kami|Kami]]" are tutelary kami of one's birthplace. Ubusunagami are a type of a guardian deity connected to the place of one's birth. It is believed this kami protects you from before you are born until after you die, and it will continue to do so throughout your life even if you move to another location.
+
+While there are similarities between ubusunagami and [[Ujigami - Clan Kami|ujigami]], the relationship between ujigami and their follower (氏子, ujiko) is based on bloodlines, the relationship between an ubusunagami and their follower (産子, ubuko) is based on a faith linked to geographical location.
+# Scenario context
+
+_Ubusunagami_ are the closest term that describes the popular perception of _Kami_. These are the most common category of _Kami_, that inhabit a localized natural feature (mountain, river, forest), and is connected to the vast majority of people living in the surrounding area in the sense they spend most if not all of their lives in the same location, and most other _Kami_ are either unknown to them, or irrelevant to their daily existence.
+These _Kami_ are usually the only point of worship for most villages, but even larger settlements are wise to keep shrines and bring offerings for the _Ubusunagami_ of their area, among the temple complexes that may be dedicated to multiple [[Kannagara no Michi (随神の道) — The Way of the Kami|Kami]].

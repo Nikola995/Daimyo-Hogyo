@@ -1,0 +1,1 @@
+[[Yōkai (妖怪) — Supernatural Beings & Anomalies]] match the themes and alignment of DnD "Fey" incredibly well, as they are considered not inherently malevolent, rather mischievous and chaotic, and are often depicted in enchanted forests.

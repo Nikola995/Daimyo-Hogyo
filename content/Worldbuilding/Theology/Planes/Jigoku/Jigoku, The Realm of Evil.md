@@ -1,0 +1,3 @@
+Jigoku is a dark and sinister outer plane where evil creatures are drawn into existence. It is the source of Taint and where all [[Oni Lords]] and [[Oni (鬼) — Brutal Calamity Beings|Oni]] originate from.
+When even a tiny portion of Jigoku has spilled into the Material Plane, like with an interplanetary portal, it creates what is know as [[Shadowlands]], covering the area in [[Taint]].
+The plane itself can best be described as a maelstrom of pain and suffering, stretching into infinity and even connected to the Void. It is said that the realm of Jigoku has a will of its own,  and that the [[Shadowlands]] are a manifestation of that will, as it wants to corrupt and twist all life.

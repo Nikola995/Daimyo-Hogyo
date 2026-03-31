@@ -1,0 +1,4 @@
+Keppansha (血判者) — "The Blood-Sealer"
+A Keppan (血判) was the Sengoku practice of sealing an oath or contract in your own blood (often by cutting the finger). A Keppansha is someone who has signed a literal blood pact.
+# Patronage (Patron deity)
+While entirely secular in its origin, the concept of signing a blood pack in exchange for powers fits literally as being a retainer for nefarious purposes for a corrupt or ambitious [[Tenchō (天朝) - Heavenly Court]] [[Kenmon (権門) - Houses of Authority & Power|Lord]], it is also deeply occult in its implications, fitting a pact with a [[Kannagara no Michi (随神の道) — The Way of the Kami]] [[Mitama (神霊)#Ara-mitama and nigi-mitama|Vengeful Kami]] or more heretical pacts like [[Yōkai (妖怪) — Supernatural Beings & Anomalies]] or even [[Oni (鬼) — Brutal Calamity Beings]].

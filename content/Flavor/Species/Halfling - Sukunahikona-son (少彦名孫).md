@@ -1,0 +1,2 @@
+Halfling - Sukunahikona-son (少彦名孫) — "Descendants of Sukunahikona"
+**Sukunahikona (少彦名)** is a major Shinto Kami who helped build the world. He is famously described as being incredibly tiny (a dwarf deity), highly nimble, and associated with good fortune, magic, and agriculture. Having Halflings be the favored people of this specific Kami explains their height, luck, and communal nature perfectly.

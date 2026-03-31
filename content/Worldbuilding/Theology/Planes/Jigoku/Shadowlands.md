@@ -1,0 +1,2 @@
+Shadowlands are areas in the Material Plane where a portion of [[Jigoku, The Realm of Evil]] has spilled into the Material Plane. The very presence of [[Jigoku, The Realm of Evil|Jigoku]] warps the Material Plane in a corruption commonly known as [[Taint]].
+The size of the area affected is proportional to the size of the planar rift, but even a tiny portion, like an interplanar portal can spread [[Taint]] for several [[Measurements of distance (Ri)|Ri]].

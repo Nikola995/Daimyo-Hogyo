@@ -1,0 +1,9 @@
+Kirin is also known as The White Tiger, [[Shijin (五神) — Great Guardian Kami|Great Guardian]] of the West, Aspect of Earth, Lord of Spring, The Great Pacifist, and Father of Righteousness. Kirin could very well be the first fey (or at least among them). Kirin is a gigantic creature, resembling an enormous white tiger. He has three long beards and a white mane that runs down his back. Massive spikes protrude from his shoulders and he has glowing, green eyes on his friendly face. He is so in touch with the natural forces of the world that the forest of the realm are but an extension of himself. He is a good-hearted creature, seeking to restrain, rather than harm evildoers. He is also considered a protector and preserver. Three days after the burial of a good and honorable lord, daimyo, or Emperor, the top-most earth lifts from the grave and forms a crouching tiger on the grave. This is Kirin bestowing his blessings upon the deceased. In rare cases, during times of great peril, Kirin might even resurrect such an honorable leader on the third day.
+
+#### Regional Effects
+
+Kirin doesn’t have his own layer within [[Tengoku|Tengoku]]. Instead, he makes his home within the forests on the Material Plane. The forest in which Kirin is located radiates with powerful magic, creating one or more of the following effects:
+
+_**Blooming.**_ Within 5 miles of Kirin - even during the coldest winter months - flowers and trees bloom and radiate a subtle white glow, and temperatures are warm and cozy.
+
+_**Joy.**_ Animals within the forest are happy and content. Birds sing throughout the forest, and everything looks a little more beautiful.

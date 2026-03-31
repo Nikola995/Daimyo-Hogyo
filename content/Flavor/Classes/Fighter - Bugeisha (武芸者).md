@@ -1,0 +1,3 @@
+Bugeisha (武芸者) - A martial artist or master of weapons. This perfectly encapsulates the Fighter’s core identity: someone who achieves superhuman feats through rigorous, mundane training rather than divine oaths. They could be a loyal samurai, or a wandering [[Rōnin (浪人)]] seeking to perfect their swordplay.
+# Patronage (Patron deity)
+While patronage for this class leans heavily to [[Tenchō (天朝) - Heavenly Court]], it is not restricted, as this is one of the rare classes without magical abilities, so patronage has no role aside from roleplay. So, yes, a [[Kannagara no Michi (随神の道) — The Way of the Kami]] patron would be acceptable for this class.

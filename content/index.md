@@ -1,6 +1,6 @@
 ---
-title: Welcome to Quartz
+title: Welcome to Daimyō Hōgyo
 ---
 
-This is a blank Quartz installation.
-See the [documentation](https://quartz.jzhao.xyz) for how to get started.
+This is the starting page that allows you to navigate the entire guide.
+See the [[Overview]] to get started.

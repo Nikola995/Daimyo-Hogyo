@@ -1,0 +1,3 @@
+Orochi is also known as The Eight-Headed Serpent, The Inevitable, Aspect of Metal and Void, Lady of Death, and Mother of Fate. Orochi wants to protect the cycle of life, doing so at any cost. She doesn’t have morality like the other [[Shijin (五神) — Great Guardian Kami|Shijin]], and she values neither consciousness nor life in the traditional sense. As long as new life keeps springing into existence and keeps dying, Orochi is content. A single life means nothing to her, though she has a burning hatred for undead creatures, which she sees as a mockery of life itself.
+
+Orochi’s makes her lair in [[Youdu]].

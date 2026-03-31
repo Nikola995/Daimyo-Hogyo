@@ -1,0 +1,2 @@
+Chokushi Gyōretsu (勅使行列) - "The Imperial Envoy Procession" are delegations sent by [[Tennō (天皇) – Emperor|The Emperor]] to deliver decrees, perform rituals at distant shrines, or grant titles.
+They consists of the Chokushi (勅使) - The Imperial Envoy, the title given to the head priest leading the group. He is escorted by an entire squadron of [[Konoe (近衛) - "Imperial Guard"]], who protect the passage of the [[Shuinjō (朱印状) - "Vermilion Seal Document"]] to their intended destination.

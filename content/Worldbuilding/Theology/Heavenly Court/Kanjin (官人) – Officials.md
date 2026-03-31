@@ -1,0 +1,1 @@
+The kanjin are any and all officials under the employment of the state. They hold various offices and titles, and individuals are not limited to a single office/title. Kanjin are separated into 2 general categories [[Bunkan (文官) - Civil Officials]] and [[Bukan (武官) — Martial Officials (Retainers)]].

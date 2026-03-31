@@ -1,0 +1,5 @@
+The substance of evil pervades the [[Shadowlands]], poisoning the area with its contaminating presence. This corruption, commonly known as the Shadowlands Taint, affects everything that walks and breathes among it with the notable exception of the nezumi. All who tread in this dark realm are bathed in its evil, and most suffer horribly from the exposure.
+The Taint affects the body, mind, and spirit. It mars the flesh, maddens the brain, and poisons the soul. It causes unnatural growth and infuses the flesh with virulent cancers, eventually transforming its victims into corrupted puppets: tattered husks under the control of the lords of the Shadowlands. It affects the mind as well as the body, causing terrible madness in its victims. Irritability and aggressiveness escalate into paranoia and delusions, culminating in extreme homicidal mania.
+
+# Resisting the Taint
+The most reliable defense against the Taint while traveling in the [[Shadowlands]] is [[Jade]]. Jade absorbs the Tainted energies that would normally corrupt the character carrying it, slowly darkening and softening as its purity gives way to the corruption it is taking in.

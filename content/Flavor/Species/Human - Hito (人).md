@@ -1,0 +1,1 @@
+Human - Hito (人) - Simply "People"

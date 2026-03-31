@@ -1,0 +1,8 @@
+The Shōgun is the supreme military ruler, designated by the [[Tennō (天皇) – Emperor]]  to be the direct enactor of his will. Initially, The Shōgun was the God of War of the pantheon, wielding awesome powers in combat. In times of stability and peace, the title shifts more into an administrative role, but in times when it was needed, the title holder was beckoned to again use his powers for war.
+
+As the title is hereditary, it can and is currently leading to a Shōgun that is weak, ineffective or inept. In such periods, The Shōgun’s authority does not hold over the [[Daimyō (大名) – Regional lords]] of the realm, and even though they may be his _de jure_ vassals, _de facto_ they can act independently, completely disregarding the commands of the Shōgun, with only the Emperor’s word being absolute and unquestionable.
+
+# The First Shōgun - Susanoo
+
+Not much is known about [Susanoo](https://en.wikipedia.org/wiki/Susanoo-no-Mikoto) (スサノオ), but the establishment of [[Tenchō (天朝) - Heavenly Court]] by his sister [[Tennō (天皇) – Emperor#The First Tennō - Amaterasu|The First Tennō - Amaterasu]] which unified the realm with their [[The Unifying War of the First Emperor]] was in large part aided by his capability as a leader of her armies and a legendary warrior.
+Although, never confirmed (or denied), it is believed that Amaterasu and her brother Susanoo are [[Amatsukami - Heavenly Gods|Amatsukami]] that originate from [[Takamagahara]], and they descended from the [[Floating Bridge of Heaven]] to help the Material Plane survive.

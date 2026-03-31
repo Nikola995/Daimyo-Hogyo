@@ -1,0 +1,7 @@
+Tsuburo the Gluttonous is also known as the Oni Lord of Pleasures and Sins, and the Master of Self Indulgence. He has an insatiable hunger, eating any lesser creature that gets in his way. Unlike most other Oni Lords, he has never created spawn, nor would he ever do so: Tsuburo does not wish to share his meals with anyone or anything.
+
+He appears as a massive bloated and twisted humanoid, with broken and flobby skin from overconsumption. He has three gaping maws on his face, all three in constant chewing motion, and each leading to a separate stomach. His flesh is a soft butter-like substance, that even a child could punch through. However, his massive body is held together by his own all-consuming will, granting him godlike vigor and regeneration.
+
+The Master of Self Indulgence is slow but calculating, though he doesn’t possess the ability to change his shape - Tsuburo doesn’t have the patience for subtle manipulations, as it would require him to stop eating.. He can spit large amounts of corrosive, sticky saliva, which stops his food from fleeing. The stench of decomposing creatures follows him wherever he goes.
+
+Cults that center around Tsuburo are usually cannibals. They regularly have feasts, and invited guests more often than not end up on the menu. They carve the Mark of Tsuburo onto their stomachs.

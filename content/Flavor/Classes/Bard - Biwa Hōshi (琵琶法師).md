@@ -1,0 +1,5 @@
+[Biwa hōshi](https://en.wikipedia.org/wiki/Biwa_h%C5%8Dshi) (琵琶法師) - "Lute Priests", were travelling performers in the era of Japanese history preceding the Meiji period. They earned their income by reciting vocal literature to the accompaniment of biwa music. Biwa hōshi were mostly blind, and adopted the shaved heads and robes common to Buddhist monks.
+
+# Alternative #1
+The alternative way to construct a Bard within the historical context of medieval Japan is to frame them as originating from the entertainer social class (_geinin_), in which case they would be a Geinōsha (芸能者) – “performer/entertainer”.
+It should be noted that Japan had a strict caste system, and entertainers were part of the [Hinin](https://www.japanesewiki.com/history/Hinin.html), who were considered one of the lowest classes (one step removed from the outcaste groups), so in such a setting they would be treated with little respect, while also expected to treat almost everyone else with a lot of respect.

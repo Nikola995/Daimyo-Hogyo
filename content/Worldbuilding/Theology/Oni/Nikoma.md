@@ -1,0 +1,7 @@
+Nikoma the Destroyer is the Oni Lord of Destruction and Wrath and the Brass Obliterator. This monstrous, quadrupedal oni resembles construct more than an oni. He has eight massive horns protruding around his shoulders, and no visible eyes. He is made entirely of brass, his chest more skeletal than anything else. He possesses the strength and ferocity of a much larger creature, and he is fueled by the fire within him, which is the physical manifestation of all wrath.
+
+Much like [[Ebanus]], Nikoma has never bothered creating spawn; he is too wild and too preoccupied with destruction. In fact, Nikoma feels a constant need to destroy and kill, which has earned him the title of Destroyer. Though he might appear feral, he is not without strategy, and is quick to adapt to new threats.
+
+Unlike most other [[Oni (鬼) — Brutal Calamity Beings|oni]], Nikoma cannot change his shape. He isn’t bothered by this, however, as he has no intention of infiltration or manipulation. Nikoma attacks using brute force. He is remarkably resistant to magic, and his brass body is almost impenetrable.
+
+The cults that worship Nikoma often sharpen their teeth and wear gloves with brass claws attached. They favor organizing rooster battles, dog fights, and gladiatorial combat. They have the Mark of Nikoma tattooed in a brazen color.

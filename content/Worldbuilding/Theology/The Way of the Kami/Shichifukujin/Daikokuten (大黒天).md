@@ -1,0 +1,3 @@
+[Daikokuten](https://en.wikipedia.org/wiki/Daikokuten) is one of the [[Shichifukujin - The Seven Lucky Gods]]. He is a patron of farmers, cooks and jobs related to money such as bankers.
+# Historical context
+Daikokuten originated from [Mahākāla](https://en.wikipedia.org/wiki/Mah%C4%81k%C4%81la "Mahākāla"), the Buddhist [Deva](https://en.wikipedia.org/wiki/Deva_\(Buddhism\) "Deva (Buddhism)") (天, _Ten_) conflated with the native [Shinto](https://en.wikipedia.org/wiki/Shinto "Shinto") god [Ōkuninushi](https://en.wikipedia.org/wiki/%C5%8Ckuninushi "Ōkuninushi").

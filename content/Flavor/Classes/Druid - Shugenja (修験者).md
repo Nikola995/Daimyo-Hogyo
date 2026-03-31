@@ -1,0 +1,4 @@
+Shugenja (修験者) were ascetic mystics who practiced [Shugendō](https://en.wikipedia.org/wiki/Shugend%C5%8D), a syncretic Esoteric Buddhist religion. Shugendō literally translates to "the path of training to achieve spiritual power." It is a highly syncretic, experiential religion. The practitioners do not believe in safely praying to Kami from a clean, manicured shrine; they believe in going into the deadly wilderness, suffering, and earning spiritual power (_Genriki_) firsthand.
+# Patronage (Patron deity)
+Patronage for this class is limited only to [[Kannagara no Michi (随神の道) — The Way of the Kami]].
+The closest category to the real-life practice would be an [[Ubusunagami - Birth Kami]], but it can be adapted for most other categories as well.

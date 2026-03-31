@@ -1,0 +1,2 @@
+Goliath - Daidara-son (大太孫) "Descendants of Daidara."
+In Japanese folklore, the Daidarabotchi is a colossal giant said to have shaped the mountains and lakes of Japan with his bare hands. Calling them _Daidara-son_ roots their 7-8 foot towering stature directly into an ancient Japanese mythological giant, while acknowledging they are mortal, intelligent beings.

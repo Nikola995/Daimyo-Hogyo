@@ -1,0 +1,1 @@
+You can use Inspiration after rolling, but before knowing the result.

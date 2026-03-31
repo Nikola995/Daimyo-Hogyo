@@ -1,0 +1,1 @@
+Not much is known about Saisho, other than that he is the first and most powerful of the Oni Lords and the ruler of Jigoku. Luckily, he has no interest in the world of men, and for the time being, he is content within the realm of Jigoku.

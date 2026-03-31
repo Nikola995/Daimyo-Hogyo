@@ -1,0 +1,1 @@
+[Bishamonten](https://en.wikipedia.org/wiki/Vai%C5%9Brava%E1%B9%87a#In_Japan) is one of the [[Shichifukujin - The Seven Lucky Gods]]. He is a patron of warriors and fighters, a sort of god of war, but also the protector of those who follow the rules and behave appropriately.

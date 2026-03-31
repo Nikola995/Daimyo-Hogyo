@@ -1,0 +1,1 @@
+Some foods are so good, they restore your spirit and body. However they are usually perishable, within a few days, but consuming one before it spoils fills ones need for that day's nutrition. By the mere fact they offer hit point restoration, they act as small potions of healing.

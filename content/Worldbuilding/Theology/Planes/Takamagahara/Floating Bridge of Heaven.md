@@ -1,0 +1,1 @@
+**Ame-no-ukihashi** (天浮橋) - Floating Bridge of Heaven is believed to be the bridge that connect the Material Plane and [[Takamagahara]].

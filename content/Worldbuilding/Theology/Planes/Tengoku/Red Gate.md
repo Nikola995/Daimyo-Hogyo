@@ -1,0 +1,1 @@
+The Red Gate is believed to be the physical entrance into [[Tengoku]].

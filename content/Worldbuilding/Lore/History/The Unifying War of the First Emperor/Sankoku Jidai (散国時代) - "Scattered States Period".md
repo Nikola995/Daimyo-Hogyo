@@ -1,0 +1,19 @@
+Before [[The Unifying War of the First Emperor]], the realm was even more divided than it is currently. It was the age of the tribes and petty kings, every stronghold was acting separately and in their own interests, frequently fighting among each other, with no one truly gathering enough power to establish dominion. This period is called _**Sankoku Jidai**_ – 散国時代 (“Scattered States Period”).
+The clan heads that ruled their domains usually styled themselves as **Lords**, with grandiose titles that elevated their authority and prestige. Not much is preserved as records from this period, as writing was a rare luxury, and the period of rule of most Lords is a guess at best, and a fabrication at worst.
+Not all clans ruled over a domain, some stronger clans were able to establish permanent retainer clans through the use of _blood-oaths_, which would later be codified under [[Tenchō (天朝) - Heavenly Court]] as [[Kishōmon (起請文) - Written Oath]].
+Most ancient clans that survived from this period usually claim a legendary founding. These stories were usually shared orally and embellished over time, gaining a sort of mythical status among the commoners, strengthening a clans legitimacy. 
+The period was abruptly ended by the invasion of the [[Bakemono-chō (化け物朝) – “Court of Monsters”]], during which most clans were completely wiped out, as their long standing feuds with their neighbors and honor kept them fighting alone and thus were easily crushed, with the exception of very few who were able to settle their differences and form a united front. The calamity was stopped with the establishment of [[Tenchō (天朝) - Heavenly Court]] that enforced centralized authority over every province, and created a unified realm for the first time in known history.
+# [[Engō-no-Kuni (遠郷国) - Province of Distant Homes]] during Sankoku Jidai
+[[Engō-no-Kuni (遠郷国) - Province of Distant Homes]] was an especially turbulent region during this period, as the geography allowed for the persistence of isolated smaller settlements. Due to this fact, raiding was the preferred way of warfare rather than outright vassalage or conquest, with the stronger clans usually exerting tribute as a payment to not raid their smaller neighbors. 
+However, constant raiding leads to pillaging, kidnapping and killing, which end up in long-standing grudges that can only be settled as debts of honor and blood.
+The most well-known such blood feud was between the 2 most powerful Lords of the province commonly know as **Rinen Shōretsu** (理念衝裂) - _“Rending of Principles”_.
+## Rinen Shōretsu (理念衝裂) - “Rending of Principles”
+
+The Rending of Principles is the poetic name given to the blood-feud that lasted for an unknown number of generations between the [[Sankoku Jidai (散国時代) - "Scattered States Period"#Hisui no Kimi (翡翠の君) - The Jade Lords|The Jade Lords]] and the [[Sankoku Jidai (散国時代) - "Scattered States Period"#Heikō no Kimi (平衡の君) - Lords of Equilibrium|The Lords of Equilibrium]]. It is one of the rare feuds from this period that was able to find a peaceful resolution as the last Lords of both clans (last as in last before the [[Daimyō (大名) – Regional lords|Daimyō]] system was implemented) settled their differences, and even joined forces to fight against the [[Bakemono-chō (化け物朝) – “Court of Monsters”]], commonly retold in the myths of [[The Siege of the Standing Mountain - Tateyama-no-hōisen (立山の包囲戦)]] and [[The Call of the Enduring Principle - Kūri no Yobigoe (空理の呼び声)]].
+### Hisui no Kimi (翡翠の君) - The Jade Lords
+
+The title that the [[Hisuida Clan (Daimyō) (Rectitude)|Hisuida]] clan heads stilled themselves as during Sankoku Jidai.
+
+### Heikō no Kimi (平衡の君) - Lords of Equilibrium
+
+The title that the [[Kūrinaga Clan (Void)|Kūrinaga]] clan heads stilled themselves as during Sankoku Jidai.

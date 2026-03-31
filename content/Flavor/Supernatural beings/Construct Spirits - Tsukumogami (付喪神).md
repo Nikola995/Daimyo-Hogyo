@@ -1,0 +1,1 @@
+[[Tsukumogami - Tool Kami]] are by definition spirits that animate an inanimate objects.

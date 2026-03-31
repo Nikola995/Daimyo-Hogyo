@@ -1,0 +1,4 @@
+D&D Aberrations (Mind Flayers, Beholders) are alien, defying natural anatomy and reality. Japanese folklore usually categorizes weird things as Yokai, but for something truly outside the natural order of the Kami Igyō (異形) — "Grotesque Forms" or "Bizarre Shapes" is used. In Japanese media and classical literature, _Igyō_ is the exact term used to describe something heteromorphic, twisted, and utterly alien to the natural world. It implies a horrifying mutation or an entity that simply should not exist in the physical realm.
+
+# Oozes - Dorotabō (泥田坊)
+Slimes and oozes are frequently categorized as a specific type of Yokai in folklore, specifically Dorotabō (泥田坊) - "mud spirits", but they make more sense as a unique subcategory of Abberrations, rather than Fey.

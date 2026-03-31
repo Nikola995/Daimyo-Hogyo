@@ -1,0 +1,1 @@
+The Perennial Monsoon is a layer of [[Tengoku]] that contains the very essence of wind and weather. It is an endless sea with violent storms overhead. A typhoon of world-shattering proportions moves through the Perennial Monsoon. This typhoon is the Cleansing Cyclone: [[Ryu]]’s lair.

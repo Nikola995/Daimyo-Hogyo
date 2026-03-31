@@ -1,0 +1,4 @@
+[Jurōjin](https://en.wikipedia.org/wiki/Jur%C5%8Djin) is one of the [[Shichifukujin - The Seven Lucky Gods]]. He is the god of longevity and patron to the arts associated with it. These include temple-scholars, physicians, herbalists and the keepers of guild records (age, land deeds, contracts).
+
+# Historical context
+He is the god of [longevity](https://en.wikipedia.org/wiki/Longevity "Longevity"). Jurōjin originated from the Chinese [Taoist](https://en.wikipedia.org/wiki/Taoist "Taoist") god, the [Old Man of the South Pole](https://en.wikipedia.org/wiki/Old_Man_of_the_South_Pole "Old Man of the South Pole") or Star of the Old Man. He is known as the immortal of the [Northern Song dynasty](https://en.wikipedia.org/wiki/Song_Dynasty "Song Dynasty") (960–1127), and may have been a historical figure of the period.

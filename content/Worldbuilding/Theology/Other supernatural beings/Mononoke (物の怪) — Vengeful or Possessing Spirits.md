@@ -1,0 +1,1 @@
+This is a catch-all term for curses, possession, invisible afflictions, but also includes human resentment or corrupted spirits.

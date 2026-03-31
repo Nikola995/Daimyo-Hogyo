@@ -1,0 +1,5 @@
+Suzaku is also known as The First Phoenix, [[Shijin (五神) — Great Guardian Kami|Great Guardian]] of the South, Aspect of Fire, Lady of Summer, Giver of Life, and Mother of Knowledge. She resembles a mixture between an eagle and a peacock, with radiant, red feathers covering her massive body. While they resemble feathers, they aren’t actually material, but rather they are fiery and radiant energies, contained within shapes that resemble feathers. Suzaku leaves a trail of fiery glimmer behind her from her massive tail feathers. She is a gigantic creature, capable of putting fear and respect into any mortal, though her body language is warm and welcoming.
+
+Suzaku and her [[Shijin Serafs|phoenixes]] also guard the constellation known as the [[Red Gate]], which is believed to be the physical entrance into [[Tengoku|Tengoku]].
+
+Suzaku’s lair is the [[Radiant Soul]].

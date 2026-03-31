@@ -1,0 +1,1 @@
+During combat, performing a skill check takes a full action, However, if you have proficiency or higher, you can take it as a bonus action.

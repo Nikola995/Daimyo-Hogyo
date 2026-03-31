@@ -1,0 +1,1 @@
+Shinshi (神使) lit. 'spirit envoy') are animals in Japanese mythology that are believed to be associated with a [[Kannagara no Michi (随神の道) — The Way of the Kami|kami]]. 

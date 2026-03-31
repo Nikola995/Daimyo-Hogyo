@@ -1,0 +1,2 @@
+Bakushin ((幕臣) - "Vassal of the Tent" are retainers to the [[Shōgun (将軍) – Supreme military ruler]], some of the most elite samurai.
+`Bakushin (幕臣) literally translates to "vassal of the tent" (the Shogunate).`

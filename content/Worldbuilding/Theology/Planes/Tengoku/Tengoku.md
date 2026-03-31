@@ -1,0 +1,1 @@
+Tengoku is the Far Plane the [[Shijin (五神) — Great Guardian Kami|Shijin]] originate from.

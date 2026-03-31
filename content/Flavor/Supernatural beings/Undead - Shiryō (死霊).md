@@ -1,0 +1,2 @@
+Shiryō (死霊) — "Dead Spirits" is the umbrella term for the dead who have not passed on.
+Within the Shiryō, you have your Onryō (怨霊) (vengeful ghosts/banshees) and your physical undead like the Gashadokuro (starving skeletons), all unified by the concept of Kegare (the spiritual defilement of death).
